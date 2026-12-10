@@ -1,0 +1,10 @@
+# source footage and derived renditions (large; kept outside the repo)
+*.MOV
+*.mov
+*_med.mp4
+src/
+
+# regenerated build products
+build/
+__pycache__/
+*.pyc
